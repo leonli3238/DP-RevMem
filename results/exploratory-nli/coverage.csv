@@ -1,0 +1,17 @@
+source,user,sessions,skipped,messages,first_messages,slots,changed,first_hits,revision_hits,changed_first_hits,changed_both_hits,changed_both_hits_correct,changed_both_correct,stable_false_flips,stable_wrong_to_correct,stable_correct_to_wrong,stable_wrong_to_wrong
+deepseek,user_a,97,2,410,76,28,5,6,20,1,1,0,1,8,3,5,0
+deepseek,user_b,99,0,413,53,28,5,6,18,2,2,2,2,7,4,2,1
+deepseek,user_c,92,7,416,51,28,5,7,22,1,1,0,0,9,4,4,1
+deepseek,user_d,98,1,452,48,28,5,6,17,1,0,0,1,9,5,3,1
+qwen,user_a,95,4,399,73,28,5,7,17,4,3,1,1,10,2,7,1
+qwen,user_b,99,0,403,51,28,5,7,18,2,2,0,0,7,4,3,0
+qwen,user_c,94,5,418,42,28,5,8,26,1,1,0,0,11,9,1,1
+qwen,user_d,98,1,425,48,28,5,5,21,1,0,0,1,5,4,0,1
+openai,user_a,99,0,437,81,28,5,3,21,0,0,0,2,7,1,6,0
+openai,user_b,98,1,413,56,28,5,6,20,2,2,0,0,11,4,5,2
+openai,user_c,98,1,471,55,28,5,7,21,1,0,0,0,14,9,4,1
+openai,user_d,99,0,460,49,28,5,4,19,2,2,1,2,9,6,1,2
+tencent,user_a,97,2,414,69,28,5,4,19,1,1,0,1,8,3,4,1
+tencent,user_b,99,0,402,53,28,5,7,22,3,3,1,2,12,6,5,1
+tencent,user_c,93,6,402,53,28,5,8,20,1,0,0,0,9,5,3,1
+tencent,user_d,96,3,419,35,28,5,5,22,2,2,1,2,6,5,0,1

@@ -1,0 +1,57 @@
+{
+  "task": "Offline preference labels; not official MemPABench scores",
+  "scope": "See budget_unit: per-window, per-slot timeline or full-profile timeline",
+  "source_models": {
+    "deepseek": "deepseek_deepseek-v4-flash",
+    "qwen": "qwen_qwen3.8-27b",
+    "openai": "openai_gpt-5.6-sol",
+    "tencent": "tencent_hy4-preview"
+  },
+  "condition": "simple_rag",
+  "trace_revision": "8512718161b8d7119221ee537a66efcebc15fb7c",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "encoder_max_tokens": 128,
+  "clock": [
+    1,
+    11
+  ],
+  "windows": 9,
+  "slots_per_persona": 28,
+  "threshold": 0.4,
+  "margin": 0.03,
+  "reranker": null,
+  "target_epsilon": 2.0,
+  "target_tau": 0.15,
+  "reads_per_version": 10,
+  "versions": {
+    "python": "3.14.6",
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "pyarrow": "27.0.0",
+    "PyYAML": "6.0.5"
+  },
+  "sha256": {
+    "SHA256SUMS": "191cd70b1d49b0004551c315ed70b2b021c9935c1baa07608200478e911ba393",
+    "index.parquet": "23f4a5097133c007fdab9074ba4c9cf904c8b5d0b7257742b88e9323ca3b4ed1",
+    "traces/user_a/deepseek_deepseek-v4-flash__simple_rag.tar.gz": "a67d367820264b33da430cbef12d0d169ce7801c9a759dfbc01fa751458c1b9a",
+    "traces/user_b/deepseek_deepseek-v4-flash__simple_rag.tar.gz": "c4f72ffc5cd47f1bcdebd7065ff012f756127a7bf36a0884ecf1d1a51f007861",
+    "traces/user_c/deepseek_deepseek-v4-flash__simple_rag.tar.gz": "4ba1bd964e6976e91d0959739b10b087735982d520b2ebbecebb6d2af4b97522",
+    "traces/user_d/deepseek_deepseek-v4-flash__simple_rag.tar.gz": "1868aafe9a1a220460c88ee8039824718e7a3be20091ab65bb3de1df3356aa92",
+    "traces/user_a/qwen_qwen3.8-27b__simple_rag.tar.gz": "e275b276b50fe5c8cb5d134751b086e39c8b95846e6ef9e1178d2c1962388a66",
+    "traces/user_b/qwen_qwen3.8-27b__simple_rag.tar.gz": "1f8113591495267865fad4c87a2346c9d8d663aa70d2fa8b41540225fb4b8019",
+    "traces/user_c/qwen_qwen3.8-27b__simple_rag.tar.gz": "a94d394b91db8d47117545b47d88f6a934de6a80d8b9a8401351c9dd1a3cb868",
+    "traces/user_d/qwen_qwen3.8-27b__simple_rag.tar.gz": "478882d697a5e6b2faff7e745d382370bb8374cc98778ce6d378be7b5fb23147",
+    "traces/user_a/openai_gpt-5.6-sol__simple_rag.tar.gz": "95d92aa252c5bddd4a84af45a54f736d81ef7c964aed2d19e9fc9895d721b2cc",
+    "traces/user_b/openai_gpt-5.6-sol__simple_rag.tar.gz": "d38159d85fbf5939327849a5a2b25672cdd478a3317a07835c9de6ecbbfbdfc0",
+    "traces/user_c/openai_gpt-5.6-sol__simple_rag.tar.gz": "9dfebb6facd8837933259ee2ac346fab80f414b60655b6735efa4f8b98f3c93a",
+    "traces/user_d/openai_gpt-5.6-sol__simple_rag.tar.gz": "c4cc327532d242af0a5124acc34c66a6a6bbcb3dfc7c1e626925e37bb07422a3",
+    "traces/user_a/tencent_hy4-preview__simple_rag.tar.gz": "ac09615f7bd5c891aa499bbff2589a4f2e2ed7021141a19beb4194cefe2c7b95",
+    "traces/user_b/tencent_hy4-preview__simple_rag.tar.gz": "9fea42251ac4113d6db503872bcba262931dd18d9f029410e2a3d1b7de55a744",
+    "traces/user_c/tencent_hy4-preview__simple_rag.tar.gz": "907c5f514d6243e44345f3a342f7a340ed6c07dd80bb9b1c13670694d8f54b92",
+    "traces/user_d/tencent_hy4-preview__simple_rag.tar.gz": "32c4ca9a52249932f441ce2aea8c8a5c85d057898c1c7dafd51db59cfa2d3bde",
+    "encoder/tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "encoder/onnx/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452"
+  }
+}

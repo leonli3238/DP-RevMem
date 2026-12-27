@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dp-revmem"
+version = "0.1.0"
+description = "Two-release differentially private preference memory: channels and offline replay"
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0.2,<7",
+    "numpy>=2.1,<3",
+    "pyarrow>=18,<28",
+    "onnxruntime>=1.21,<2",
+    "tokenizers>=0.21,<0.24",
+]
+
+[project.scripts]
+dp-revmem = "dp_revmem.__main__:main"
+
+[tool.setuptools]
+packages = ["dp_revmem"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
